@@ -90,7 +90,7 @@ This validation-first loop — measure, verify on-chain, let data set the roadma
 
 ## About
 
-Built solo by **Dimitris Varkas** — self-taught developer from Crete, Greece, building trading automation and Solana tooling.
-📫 Want a bot like this (or the source)? Reach me via [Superteam Earn](https://earn.superteam.fun/) or GitHub issues.
+Built solo by **NullDegen** — independent developer building trading automation and Solana tooling.
+Contact: Want a bot like this (or the source)? Reach me via [Superteam Earn](https://earn.superteam.fun/) or GitHub issues.
 
-*© 2026 Dimitris Varkas. All rights reserved. No license is granted for reuse of the concepts-as-code described here.*
+*© 2026 NullDegen. All rights reserved. No license is granted for reuse of the concepts-as-code described here.*
